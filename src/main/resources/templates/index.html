@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="pt-BR" xmlns:th="https://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Página principal do sistema</title>
+    <link rel="stylesheet" th:href="@{/css/style.css}">
+    <link rel="stylesheet" th:href="@{/css/types-color.css}">
+</head>
+<body>
+    <script th:src="@{/js/script.js}"></script>
+    <div class="main">
+        <div class="header">
+            <img th:src="@{/images/pokedex-logo.png}" alt="logo pokedex" class="logo">
+        </div>
+
+        <form action="" id="search-form">
+            <input type="text" placeholder="Qual pokemon quer procurar" id="search-searchbar"/>
+            <button type="submit" id="search-btn">Pesquisar</button>
+        </form>
+        
+        <div id="container">
+        </div>
+    </div>
+</body>
+</html>
